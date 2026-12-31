@@ -1,0 +1,17 @@
+{
+  "name": "pstack",
+  "displayName": "pstack",
+  "version": "0.15.51",
+  "description": "Rigorous AI engineering workflow plugin ported from cursor/plugins/pstack: 22 playbooks, 24 engineering principles, multi-subagent workflows, and specialized subagents.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Lauren Tan (poteto) — Antigravity port"
+  },
+  "homepage": "https://github.com/ZhangZangQian/pstack-for-antigravity",
+  "repository": "https://github.com/ZhangZangQian/pstack-for-antigravity",
+  "suggestedPrompts": [
+    "Use /poteto-mode to investigate and fix a bug with runtime proof",
+    "Run /setup-pstack to configure Antigravity model roles and budget",
+    "Run /interrogate to adversarially review my current branch diff"
+  ]
+}
